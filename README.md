@@ -74,7 +74,7 @@ Mapa do código, testes, o contrato entre o app e o motor e como os dados entram
 - [x] Salvar o RetroArch (`D:\envsetup`)
 - [x] Salvar o Playnite (`D:\envsetup`) e centralizar os jogos em `D:\Games`
 - [x] Aba Backup: passo a passo para formatar
-- [ ] Testar os scripts do GNOME numa sessão real
+- [x] Testar os scripts do GNOME numa sessão real
 
 ## Tempo de execução das etapas
 
